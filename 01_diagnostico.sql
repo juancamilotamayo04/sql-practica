@@ -38,3 +38,6 @@ SELECT id_orden, SUM(subtotal) AS Total
 FROM compras.orden_compra_detalle 
 GROUP BY id_orden
 GO
+
+
+-- Pendiente: LEFT JOIN
