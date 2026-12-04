@@ -4,10 +4,10 @@ Es un repositorio de base de datos donde se utiliza el manejador de base de dato
 
 ## Temas practicados
 - INNER JOIN
-- SELECT con fuciones de agregación
+- SELECT con funciones de agregación
 - GROUP BY 
 - Subconsultas con NOT IN
-- Patrones con LIKE  y [0-9]
+- Patrones con LIKE y [0-9]
 - Restricciones con CHECK
 - UPDATE
 - ALTER TABLE
@@ -15,6 +15,6 @@ Es un repositorio de base de datos donde se utiliza el manejador de base de dato
 
 ## ERP_Equipo
 
-ERP_Equipo es una base de datos de un ERP con 7 departamentos (compras, ventas, inventario, proyectos, produccion, administración, finanzas) diseñada en equipo en el curso de base de datos.
+ERP_Equipo es una base de datos de un ERP con 7 departamentos (compras, ventas, inventario, proyectos, producción, administración, finanzas) diseñada en equipo en el curso de base de datos.
 
 
